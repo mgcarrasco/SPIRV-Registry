@@ -1040,8 +1040,7 @@ the number of bits required to hold an instance of the composite type.
 
 _Members_ must be the __<id>__s of <<DebugTypeMember,*DebugTypeMember*>>,
 <<DebugFunction,*DebugFunction*>>,
-or <<DebugTypeInheritance,*DebugTypeInheritance*>>. This could be a forward
-reference.
+or <<DebugTypeInheritance,*DebugTypeInheritance*>>.
 
 *Note:* If _flags_ contains the *FlagUnknownPhysicalLayout* flag, the _Size_
 is a placeholder value based on an assumed memory layout and may not correspond
