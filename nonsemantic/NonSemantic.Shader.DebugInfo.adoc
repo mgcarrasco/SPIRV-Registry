@@ -179,7 +179,7 @@ This is a non-normative list of changes to the OpenCL.DebugInfo.100 specificatio
   within the valid locations inside a block (i.e. after OpPhi, before merge/branch
   instructions).
 * Forward references in any instruction are disallowed, except as operands in
-  link:https://github.khronos.org/SPIRV-Registry/extensions/KHR/SPV_KHR_relaxed_extended_instruction.html[*OpExtInstWithForwardRefsKHR*].
+  *OpExtInstWithForwardRefsKHR*.
 * As the result of the above:
   - <<DebugTypeMember,*DebugTypeMember*>> no longer has a parent `Parent <id>`, this is
     implicit from which <<DebugTypeComposite,*DebugTypeComposite*>> lists it as a member.
@@ -276,8 +276,8 @@ All _<id>_ referred to must be defined (dangling references are not allowed).
 
 === Forward references
 
-Forward references are not allowed, except when the instruction allows it,
-and when the instruction is used with link:https://github.khronos.org/SPIRV-Registry/extensions/KHR/SPV_KHR_relaxed_extended_instruction.html[*OpExtInstWithForwardRefsKHR*].
+Forward references are not allowed, except as operands in
+*OpExtInstWithForwardRefsKHR*.
 
 === Line and Columns index
 
